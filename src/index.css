@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: #F5F4F0;
+  --color-sheet: #FFFFFF;
+  --color-inset: #ECEAE3;
+  --color-rule: #DDDAD2;
+  --color-rule-strong: #C5C0B5;
+  --color-ink: #141820;
+  --color-ink-secondary: #434B58;
+  --color-ink-muted: #656D7A;
+
+  --color-navy: #1B365D;
+  --color-navy-hover: #132846;
+  --color-dem: #255592;
+  --color-dem-soft: #6C93C4;
+  --color-rep: #A63437;
+  --color-rep-soft: #CD7C7E;
+  --color-tossup: #B0893B;
+  --color-forest: #1D5C3A;
+  --color-crimson: #9A2B2E;
+  --color-amber: #8C5A00;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-editorial {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes subtleEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-dossier {
+  animation: subtleEnter 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-dossier {
+    animation: none;
+  }
+}

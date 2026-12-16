@@ -1,0 +1,6 @@
+{
+  "name": "Овальный кабинет",
+  "description": "Политическая стратегия и симулятор президента США: кризисы, законы Конгресса, дипломатия, бюджет и выборы по 50 штатам.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
